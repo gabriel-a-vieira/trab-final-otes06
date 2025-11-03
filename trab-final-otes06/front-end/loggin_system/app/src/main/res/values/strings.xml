@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">loggin_system</string>
+    <string name="welcome_msg">Welcome User</string>
+
+    <string name="go_to_sign_in">Já possui conta? Entrar</string>
+
+    <string name="go_to_sign_up">Não possui conta? Registrar-se</string>
+</resources>
